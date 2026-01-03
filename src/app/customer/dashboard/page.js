@@ -52,9 +52,9 @@ export default function CustomerProducts() {
         {products.map(p => (
           <div key={p._id} className="col-md-4 mb-3">
             <div className="card p-3">
-              <h5>{p.name}</h5>
+              <h5>{p?.store?.name}</h5>
               <p>Price: ${p.price}</p>
-              <p>Store: {p.store.name}</p>
+              <p>Store: {p.store?.name}</p>
               <button className="btn btn-primary" onClick={() => handleAddToCart(p)}>
                 Add to Cart
               </button>
